@@ -1,0 +1,6 @@
+{
+    "require": {
+        "mercadopago/dx-php": "^1.12",
+        "phpoffice/phpspreadsheet": "^1.8"
+    }
+}
